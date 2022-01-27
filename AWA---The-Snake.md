@@ -175,13 +175,13 @@ app.loader.add('bunny', 'bunny.png').load((loader, resources) => {
 
 # Sources
 
-Notre projet github : https://github.com/MathieuBurnat/snake
-Tailwind : https://tailwindcss.com/docs/installation
-Anime.CSS : https://animate.style/
-Anime.JS : https://animejs.com/
-PixiJs : https://pixijs.com/
-PixiJs - Examples : https://pixijs.io/examples/#/demos-basic/container.js
-FlipCard : https://www.w3schools.com/howto/howto_css_flip_card.asp
+- Notre projet github : https://github.com/MathieuBurnat/snake
+- Tailwind : https://tailwindcss.com/docs/installation
+- Anime.CSS : https://animate.style/
+- Anime.JS : https://animejs.com/
+- PixiJs : https://pixijs.com/
+- PixiJs - Examples : https://pixijs.io/examples/#/demos-basic/container.js
+- FlipCard : https://www.w3schools.com/howto/howto_css_flip_card.asp
 
 --- 
 # Auteurs
