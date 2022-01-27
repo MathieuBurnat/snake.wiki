@@ -1,6 +1,3 @@
-# AWA - The Snake
-
-
 Ce document technique a pour objectif de détailler notre projet ainsi que d'exposer les librairies d'animation et de technologies web que nous avons prises.
 
 ---
